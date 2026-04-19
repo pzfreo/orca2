@@ -7,3 +7,8 @@ dependencies = [
     "cadquery>=2.4",
     "nlopt<2.10",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]

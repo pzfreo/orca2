@@ -12,9 +12,8 @@ def main() -> None:
     for h in HEIGHTS_MM:
         plate = cq.Workplane("XY").box(SIZE_MM, SIZE_MM, h, centered=(True, True, False))
         stem = f"plate_{SIZE_MM:g}x{SIZE_MM:g}x{h:g}mm"
-        cq.exporters.export(plate, str(OUT_DIR / f"{stem}.stl"))
         cq.exporters.export(plate, str(OUT_DIR / f"{stem}.step"))
-        print(f"wrote {stem}.stl and {stem}.step")
+        print(f"wrote {stem}.step")
 
 
 if __name__ == "__main__":
